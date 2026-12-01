@@ -1,6 +1,12 @@
-# Disponibilité IFDC — 23 novembre 2026
+# Disponibilité IFDC — 30 novembre 2026
 
-834 pages vérifiées · **0** disparition · **0** adresse changée · **5** produits amputés d'un fini · **0** retour
+834 pages vérifiées · **1** disparition · **0** adresse changée · **5** produits amputés d'un fini · **0** retour
+
+> data.js a été modifié : les produits disparus sont masqués, les revenus sont ressortis.
+
+## Disparus d'IFDC — masqués sur le site
+
+- **Lit IF-5865 (gris)** (lits, 999.98 $) — [if-5865](https://www.ifdc.ca/product-page/if-5865)
 
 ## Un fini en moins — le produit reste en vente
 
@@ -10,7 +16,7 @@
 - **Chaise C-1826** — parti : [t-1812-c-1826](https://www.ifdc.ca/product-page/t-1812-c-1826) · reste : 4 pages
 - **Chaise C-1835** — parti : [t-1812-c-1835](https://www.ifdc.ca/product-page/t-1812-c-1835) · reste : 4 pages
 
-## Actuellement masqués (35)
+## Actuellement masqués (36)
 
 - **Madison IF-100 — Coffre** — pieces — masqué le ?
 - **Andros** — ensembles — masqué le 2026-10-19
@@ -23,6 +29,7 @@
 - **Lit IF-5542 (noir)** — lits — masqué le 2026-09-14
 - **Lit IF-5613** — lits — masqué le 2026-10-26
 - **Lit IF-5652 (bleu)** — lits — masqué le 2026-10-26
+- **Lit IF-5865 (gris)** — lits — masqué le 2026-11-30
 - **Lit IF-5866 (noir)** — lits — masqué le 2026-11-16
 - **Lit IF-5940** — lits — masqué le 2026-10-19
 - **Lit superposé B-1842** — lits — masqué le 2026-08-24
