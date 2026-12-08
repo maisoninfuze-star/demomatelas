@@ -1,22 +1,34 @@
-# Disponibilité IFDC — 30 novembre 2026
+# Disponibilité IFDC — 7 décembre 2026
 
-834 pages vérifiées · **1** disparition · **0** adresse changée · **5** produits amputés d'un fini · **0** retour
+834 pages vérifiées · **2** disparitions · **0** adresse changée · **11** produits amputés d'un fini · **0** retour
 
 > data.js a été modifié : les produits disparus sont masqués, les revenus sont ressortis.
 
 ## Disparus d'IFDC — masqués sur le site
 
-- **Lit IF-5865 (gris)** (lits, 999.98 $) — [if-5865](https://www.ifdc.ca/product-page/if-5865)
+- **Tabouret ST-1004** (salle, 110 $) — [st-1004](https://www.ifdc.ca/product-page/st-1004)
+- **Tabouret de bar - White PU ST-1004** (salle, 105 $) — [st-1004](https://www.ifdc.ca/product-page/st-1004)
 
 ## Un fini en moins — le produit reste en vente
 
 - **Lit IF-314** — parti : [if-314e](https://www.ifdc.ca/product-page/if-314e) · reste : 1 page
+- **Lit IF-5351 (blanc)** — parti : [if-5351](https://www.ifdc.ca/product-page/if-5351) · reste : 1 page
+- **Lit IF-5352** — parti : [if-5352](https://www.ifdc.ca/product-page/if-5352) · reste : 1 page
+- **Lit IF-5354 (tissu gris)** — parti : [if-5354](https://www.ifdc.ca/product-page/if-5354) · reste : 1 page
 - **Table seulement T-1810** — parti : [t-1810-c-1727](https://www.ifdc.ca/product-page/t-1810-c-1727) · reste : 3 pages
 - **Chaise C-1825** — parti : [t-1812-c-1825](https://www.ifdc.ca/product-page/t-1812-c-1825) · reste : 3 pages
 - **Chaise C-1826** — parti : [t-1812-c-1826](https://www.ifdc.ca/product-page/t-1812-c-1826) · reste : 4 pages
 - **Chaise C-1835** — parti : [t-1812-c-1835](https://www.ifdc.ca/product-page/t-1812-c-1835) · reste : 4 pages
+- **Tabouret de bar - Black PU ST-7700-BK** — parti : [if-0260-w-st-7700](https://www.ifdc.ca/product-page/if-0260-w-st-7700) · reste : 1 page
+- **Tabouret de bar - White PU ST-7703-W** — parti : [if-0260-w-st-7703](https://www.ifdc.ca/product-page/if-0260-w-st-7703) · reste : 1 page
+- **3Pc Coffee Set IF-2027** — parti : [if-2027](https://www.ifdc.ca/product-page/if-2027) · reste : 1 page
 
-## Actuellement masqués (36)
+## Nouveautés chez IFDC — pas encore au catalogue (signalées une seule fois)
+
+- [if-6102-m-recliner](https://www.ifdc.ca/product-page/if-6102-m-recliner)
+- [if-6100-m-recliner](https://www.ifdc.ca/product-page/if-6100-m-recliner)
+
+## Actuellement masqués (38)
 
 - **Madison IF-100 — Coffre** — pieces — masqué le ?
 - **Andros** — ensembles — masqué le 2026-10-19
@@ -34,6 +46,7 @@
 - **Lit IF-5940** — lits — masqué le 2026-10-19
 - **Lit superposé B-1842** — lits — masqué le 2026-08-24
 - **Ensemble pub 3 pièces IF-1004** — salle — masqué le 2026-09-21
+- **Tabouret ST-1004** — salle — masqué le 2026-12-07
 - **Ensemble salle à manger 7 pièces T-1812/ C-1825-7Pc** — salle — masqué le 2026-10-05
 - **Ensemble salle à manger 5 pièces T-1812/ C-1825-5Pc** — salle — masqué le 2026-10-05
 - **Ensemble salle à manger 7 pièces T-1812/ C-1826-7Pc** — salle — masqué le 2026-10-05
@@ -45,6 +58,7 @@
 - **Chaise C-1577** — salle — masqué le ?
 - **Chaise C-1579** — salle — masqué le ?
 - **Bureau de travail IF-7000** — divers — masqué le 2026-08-24
+- **Tabouret de bar - White PU ST-1004** — salle — masqué le 2026-12-07
 - **Tabouret de bar - Grey PU ST-7801** — salle — masqué le 2026-09-28
 - **Sofa inclinable IF-6305** — salon — masqué le 2026-09-29
 - **Sofa inclinable IF-6306** — salon — masqué le 2026-11-16
